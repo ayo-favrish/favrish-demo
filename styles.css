@@ -2,3 +2,35 @@
 @media(max-width:900px){.site-header{padding:0 5%;height:72px}.main-nav{gap:20px}.section-pad{padding-left:6%;padding-right:6%}.product-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:30px 20px}.product-image{height:clamp(240px,42vw,380px)}.story-copy{padding:70px 9%}.contact{gap:6%}}
 @media(max-width:640px){.announcement{font-size:8px;letter-spacing:.1em}.site-header{height:68px}.wordmark{font-size:22px}.menu-toggle{display:flex;flex-direction:column;gap:5px;border:0;background:none;padding:10px}.menu-toggle span{display:block;width:22px;height:1px;background:var(--ink)}.main-nav{display:none;position:absolute;top:68px;left:0;right:0;background:var(--paper);padding:24px 6% 28px;flex-direction:column;align-items:stretch;gap:22px;border-top:1px solid var(--line);box-shadow:0 12px 20px #0000000c}.main-nav.open{display:flex}.main-nav a{font-size:12px}.main-nav .nav-cta{text-align:center}.hero{height:690px;min-height:570px;align-items:flex-end}.hero-image{background-position:58% center}.hero-shade{background:linear-gradient(0deg,rgba(18,16,13,.85),rgba(18,16,13,.25) 78%)}.hero-content{margin:0;padding:0 7% 110px;max-width:100%}.hero h1{font-size:60px}.hero-copy{font-size:12px}.hero-note{left:7%;right:7%;font-size:7px}.intro{padding-top:82px;padding-bottom:85px}.intro h2{font-size:40px}.intro-copy{font-size:11px}.collection{padding-top:75px;padding-bottom:75px}.section-heading{display:block;margin-bottom:28px}.section-heading h2{font-size:37px}.section-heading>p{margin-top:12px}.product-grid{gap:26px 12px}.product-image{height:clamp(190px,62vw,310px)}.product-meta{display:block;padding:13px 0 10px}.product-meta h3{font-size:15px}.product-meta strong{display:block;margin-top:9px}.product-meta p{font-size:8px}.product-tag{font-size:6px;top:8px;left:8px;padding:7px}.order-link{font-size:7px;letter-spacing:.06em}.story{grid-template-columns:1fr}.story-image{min-height:430px;height:110vw;max-height:550px}.story-copy{padding:70px 7% 75px}.story h2{font-size:50px}.quote-band{padding:72px 15px}.contact{grid-template-columns:1fr;padding-top:78px;padding-bottom:78px;gap:55px}.contact h2{font-size:42px}.contact-details{padding:0;gap:30px 18px}.footer{grid-template-columns:1fr 1fr;padding:35px 7% 25px}.footer>p{grid-column:1/-1;grid-row:2;text-align:left;margin:0}.footer>div{grid-column:1/-1;grid-row:3;justify-content:flex-start}.footer small{grid-row:4}.whatsapp-float{width:50px;height:50px;right:15px;bottom:15px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
+
+
+/* Favrish oxblood colour direction */
+:root{--ink:#4a1022;--muted:#78636a;--cream:#f5eeeb;--paper:#fcf8f6;--gold:#b99562;--line:#e6d8d6}
+.announcement{background:#3b0b1a;color:#f3e7e5}
+.site-header{background:#fcf8f6}
+.wordmark{color:#4a1022}
+.main-nav .nav-cta{background:#4a1022;color:#fff}
+.main-nav a:hover,.footer a:hover{color:#a66b77}
+.hero{background:#42101f}
+.hero-shade{background:linear-gradient(90deg,rgba(43,7,19,.88) 0%,rgba(43,7,19,.58) 48%,rgba(43,7,19,.12) 100%)}
+.eyebrow{color:#9a6c70}.eyebrow.light{color:#e2c4c2}
+.hero h1 em,.story h2 em,.quote-band em{color:#e0b9b4}
+.button-gold{background:#b99562;color:#32101a}.button-gold:hover{background:#d0b184}
+.hero-note{color:#f0d9d4}
+.text-link{border-color:#b99562}.text-link span{color:#a66b77}
+.collection{background:#f5eeeb}
+.product-images{background:#e9dcd9}
+.product-tag{background:rgba(252,248,246,.94);color:#4a1022}
+.product-meta h3{color:#4a1022}
+.order-link{border-top-color:#d8c2c2;color:#6b2438}.order-link:hover{color:#a04a60}
+.price-note{color:#78636a}
+.story-image{background:#eadbd8}
+.story h2 em{color:#8f4254}
+.values>div{border-color:#e2cfce}.values>div>span{color:#9b5865}
+.button-dark{background:#4a1022;color:#fff}.button-dark:hover{background:#2d0814}
+.quote-band{background:#3b0b1a;color:#fff}.quote-band>span{color:#d5a8a8}
+.contact-details p:not(.eyebrow),.contact-details a{color:#5b3c43}
+.contact-details a{border-color:#b99562}
+.footer{background:#3b0b1a;color:#fff}.footer .wordmark{color:#fff}
+.footer>p{color:#d6bfc1}.footer a{color:#f0dfe0}
+.footer small{border-color:#61303d;color:#c9aeb2}
